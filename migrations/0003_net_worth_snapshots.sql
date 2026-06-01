@@ -1,0 +1,16 @@
+CREATE TABLE net_worth_snapshots (
+  id TEXT PRIMARY KEY,
+  month TEXT NOT NULL UNIQUE,
+  assets_cents INTEGER NOT NULL DEFAULT 0,
+  liabilities_cents INTEGER NOT NULL DEFAULT 0,
+  net_worth_cents INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO net_worth_snapshots (id, month, assets_cents, liabilities_cents, net_worth_cents) VALUES
+  ('nw-2025-12', '2025-12', 64800000, 25900000, 38900000),
+  ('nw-2026-01', '2026-01', 66200000, 25650000, 40550000),
+  ('nw-2026-02', '2026-02', 66950000, 25400000, 41550000),
+  ('nw-2026-03', '2026-03', 68100000, 25100000, 43000000),
+  ('nw-2026-04', '2026-04', 69500000, 24800000, 44700000),
+  ('nw-2026-05', '2026-05', 70900000, 24715000, 46185000);
