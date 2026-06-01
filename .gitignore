@@ -8,8 +8,6 @@ dist/
 
 # TanStack / Vite generated state
 .tanstack/
-routeTree.gen.ts
-app/routeTree.gen.ts
 
 # Cloudflare / Wrangler local state
 .wrangler/
